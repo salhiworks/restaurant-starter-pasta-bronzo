@@ -1,0 +1,1887 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 22,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 18,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 21,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+        "name": "Pasta",
+        "items": [
+          {
+            "id": "522636a2-5e28-4f87-b10b-98108a184af6",
+            "name": "Alla vodka",
+            "image": "photos/vodka.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "1708f68d-d736-41dc-8d14-717c990c9658",
+                "name": "Bowl",
+                "price": 1900,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d87a45f9-f9fa-4298-9a12-c544a19b5282",
+                "name": "Big bowl",
+                "price": 2600,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.618Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Tomato cooked down hard, cream, a splash of vodka and a little chili.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "bb347341-2583-44dd-a6b5-8b46967b0763",
+            "name": "All’amatriciana",
+            "image": "photos/amatriciana.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "dbe18402-6671-4f7f-bd47-92fd064dffce",
+                "name": "Bowl",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c66d95bc-fc98-41dd-b244-12cdcf8c7323",
+                "name": "Big bowl",
+                "price": 2800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.648Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Tomato, crisp guanciale, black pepper and Pecorino.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "84868e5c-c024-4fb4-89c1-e621dc67a238",
+            "name": "Alla Norma",
+            "image": "photos/norma.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "cab8714c-079e-48db-bb7a-1359cb925c90",
+                "name": "Bowl",
+                "price": 1900,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7c7d9658-1853-4329-8378-f25425adc0cb",
+                "name": "Big bowl",
+                "price": 2600,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.658Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Fried eggplant, tomato, basil and salted ricotta.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "99746c74-d62c-4a48-bad6-e7dcbbe8dfec",
+            "name": "Al pesto di pistacchi",
+            "image": "photos/pistacchi.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "7a139ce4-058a-4c91-ae7c-6ea6dbdbd0d1",
+                "name": "Bowl",
+                "price": 2200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d861b414-0d1e-4571-87d3-7715b99d5973",
+                "name": "Big bowl",
+                "price": 2900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.667Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Pistachios, basil, lemon zest and good oil, pounded coarse.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2fcb1f68-43ea-4135-a02f-f5e21fb567ed",
+            "name": "Ai funghi",
+            "image": "photos/funghi.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "0e530900-a9b7-4563-99be-0074284ae207",
+                "name": "Bowl",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "6255b38b-5508-4b2d-8a7a-9d7c71ba9f44",
+                "name": "Big bowl",
+                "price": 2800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.676Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Cremini and oyster mushrooms browned in butter, with thyme.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8bae4214-bbeb-407d-882e-42c144dbe2f1",
+            "name": "Al pomodoro",
+            "image": "photos/pomodoro.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "9b9c4d4c-a6bf-4550-8dd7-d78ce8660a08",
+                "name": "Bowl",
+                "price": 1700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "03ae91fe-4765-4ca4-b953-08bf80fc97f9",
+                "name": "Big bowl",
+                "price": 2400,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.685Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Tomato, basil, olive oil. Nowhere to hide.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "35f1a9d6-cae4-4225-9214-f5d832b1d57c",
+            "name": "Cacio e pepe",
+            "image": "photos/cacio-e-pepe.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "886771d6-e7dc-4fee-b6aa-94e6f610b746",
+                "name": "Bowl",
+                "price": 1800,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0691ddb0-dcdb-4f0e-9ce0-cfa7b4a3ab36",
+                "name": "Big bowl",
+                "price": 2500,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.694Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Pecorino, toasted black pepper and the water the pasta cooked in.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b5e0587b-537e-4535-8e1c-ec7992d67379",
+            "name": "Con salsiccia e cime di rapa",
+            "image": "photos/salsiccia.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "cda3afb8-20d9-49be-85a4-9998ca4db67e",
+                "name": "Bowl",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "609e77ab-64d8-4787-8a73-72cdd0c6056e",
+                "name": "Big bowl",
+                "price": 2800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.701Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Pork sausage, broccoli rabe, garlic and chili.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e7b170e3-1d00-4894-9d06-931de2673ac0",
+            "name": "Al ragù",
+            "image": "photos/ragu.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2ef9cb38-641d-4f30-84ee-a98a49961814",
+              "e49f5b62-8073-4ce5-b903-df66e31057c4",
+              "3fa8d1be-8149-4bad-ab93-9f02536ea550"
+            ],
+            "variants": [
+              {
+                "id": "d8eac01d-35f2-4303-bd39-2ce819d4b276",
+                "name": "Bowl",
+                "price": 2200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "efbb6b8d-c050-473c-85de-53fa285ae9e9",
+                "name": "Big bowl",
+                "price": 2900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.709Z",
+            "categoryId": "908f70b5-a291-4878-8e6b-1df08eb24c99",
+            "description": "Beef and pork, cooked low for most of a day.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.573Z",
+        "description": "Nine sauces. Any shape you like."
+      },
+      {
+        "id": "fade6d45-f8df-470f-b85f-23dec0b1fbc5",
+        "name": "Antipasti",
+        "items": [
+          {
+            "id": "a697f26b-a39b-47be-a281-daec79ca4979",
+            "name": "Burrata e pomodorini",
+            "image": "photos/burrata.png",
+            "price": 1700,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.717Z",
+            "categoryId": "fade6d45-f8df-470f-b85f-23dec0b1fbc5",
+            "description": "A whole burrata, blistered tomatoes, grilled bread.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "eef09d97-5423-4e6c-a197-b8552c0dff34",
+            "name": "Arancini al ragù",
+            "image": "photos/arancini.png",
+            "price": 1400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.723Z",
+            "categoryId": "fade6d45-f8df-470f-b85f-23dec0b1fbc5",
+            "description": "Four saffron rice balls with ragù and melted cheese inside.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c3eb9aad-3bcf-4f39-a00a-b05356900cfd",
+            "name": "Polpette al sugo",
+            "image": "photos/polpette.png",
+            "price": 1500,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.730Z",
+            "categoryId": "fade6d45-f8df-470f-b85f-23dec0b1fbc5",
+            "description": "Beef and pork meatballs in tomato, with whipped ricotta.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8a1685d8-ade6-4f4a-adfd-71540acc6267",
+            "name": "Carciofi fritti",
+            "image": "photos/carciofi.png",
+            "price": 1400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T03:50:54.895Z",
+            "categoryId": "fade6d45-f8df-470f-b85f-23dec0b1fbc5",
+            "description": "Baby artichokes fried open like flowers, lemon aioli.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.581Z",
+        "description": "To start, in the middle of the table."
+      },
+      {
+        "id": "a02b4c51-8353-444e-90e7-906a7dcdb0a8",
+        "name": "Al forno",
+        "items": [
+          {
+            "id": "bc89b45f-51eb-4453-b905-30816de95120",
+            "name": "Lasagna verde",
+            "image": "photos/lasagna.png",
+            "price": 2300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.745Z",
+            "categoryId": "a02b4c51-8353-444e-90e7-906a7dcdb0a8",
+            "description": "Spinach pasta, ragù and béchamel, ten layers of it. A corner piece while they last.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ffeacb72-808a-4e96-94ae-8123b0681469",
+            "name": "Ziti al forno",
+            "image": "photos/ziti.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "6bc527a7-d6cf-46b0-9d46-c527d9dc1a3a",
+                "name": "Pan for one",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "6d22edeb-f5d3-4e25-9900-8da388b5c040",
+                "name": "Pan for three",
+                "price": 4900,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.751Z",
+            "categoryId": "a02b4c51-8353-444e-90e7-906a7dcdb0a8",
+            "description": "Ziti, little meatballs, ricotta and browned mozzarella in a steel pan.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.585Z",
+        "description": "Baked until the edges catch."
+      },
+      {
+        "id": "67e7c758-1221-4005-be9e-a38c9ad76be1",
+        "name": "Insalate",
+        "items": [
+          {
+            "id": "3387678c-289a-4936-a97d-2ffbb05eced4",
+            "name": "Cicoria e acciughe",
+            "image": "photos/cicoria.png",
+            "price": 1300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.759Z",
+            "categoryId": "67e7c758-1221-4005-be9e-a38c9ad76be1",
+            "description": "Curled chicory, radicchio, anchovy and lemon, coarse breadcrumbs.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "10f764ff-c31e-405c-bd4d-d2db924a18b5",
+            "name": "Arance e finocchio",
+            "image": "photos/arance.png",
+            "price": 1300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.765Z",
+            "categoryId": "67e7c758-1221-4005-be9e-a38c9ad76be1",
+            "description": "Orange, blood orange, shaved fennel, black olives.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.591Z",
+        "description": "Cold, sharp and crisp."
+      },
+      {
+        "id": "8592dc83-4f39-4ffa-929e-d0ff2f32273b",
+        "name": "Focaccia",
+        "items": [
+          {
+            "id": "83e22422-cfe6-4803-8d6b-965be3346032",
+            "name": "Focaccia al rosmarino",
+            "image": "photos/focaccia.png",
+            "price": 900,
+            "visible": true,
+            "groupIds": [
+              "6f0aa96b-7cab-4228-84bb-566b73531d24"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.771Z",
+            "categoryId": "8592dc83-4f39-4ffa-929e-d0ff2f32273b",
+            "description": "A thick slab, rosemary and coarse salt.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "67bf5d70-0add-4db0-a7dc-30d1a018c3bf",
+            "name": "Focaccia e mortadella",
+            "image": "photos/mortadella.png",
+            "price": 1600,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.779Z",
+            "categoryId": "8592dc83-4f39-4ffa-929e-d0ff2f32273b",
+            "description": "Mortadella in loose folds, stracciatella, pistachios.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.596Z",
+        "description": "Oily, salty, still warm."
+      },
+      {
+        "id": "cbdd21db-e19d-4289-98ea-4a238401ce77",
+        "name": "Dolci",
+        "items": [
+          {
+            "id": "5d5181a1-a423-4214-8e44-74c882c4b12d",
+            "name": "Tiramisù",
+            "image": "photos/tiramisu.png",
+            "price": 1100,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.784Z",
+            "categoryId": "cbdd21db-e19d-4289-98ea-4a238401ce77",
+            "description": "Cut from the tray. A heavy hand with the cocoa.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1542453c-ef05-4160-a145-5382bd2ef89d",
+            "name": "Cannoli",
+            "image": "photos/cannoli.png",
+            "price": 1200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.791Z",
+            "categoryId": "cbdd21db-e19d-4289-98ea-4a238401ce77",
+            "description": "Three, filled when you order: ricotta, pistachio, candied orange.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "82e47f00-57d7-4fe3-b859-4519cb6fec94",
+            "name": "Torta all’olio",
+            "image": "photos/torta.png",
+            "price": 1100,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.797Z",
+            "categoryId": "cbdd21db-e19d-4289-98ea-4a238401ce77",
+            "description": "Olive oil cake, mascarpone and oranges in syrup.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.601Z",
+        "description": ""
+      },
+      {
+        "id": "143f50f4-927a-4d2f-b257-9f3c8034fe15",
+        "name": "To cook at home",
+        "items": [
+          {
+            "id": "0ca22bd7-14ec-4694-8351-5de7b072fa57",
+            "name": "Blue paper packet",
+            "image": "photos/packet.png",
+            "price": 900,
+            "visible": true,
+            "groupIds": [
+              "70646f02-c2d7-4ed2-9fb0-3154fb78756d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.804Z",
+            "categoryId": "143f50f4-927a-4d2f-b257-9f3c8034fe15",
+            "description": "One pound of dry pasta, wrapped and tied. Cooking time on the label.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          },
+          {
+            "id": "fb669496-1d5b-447c-9729-dca8cfbcadab",
+            "name": "Jar of sauce",
+            "image": "photos/jars.png",
+            "price": 1200,
+            "visible": true,
+            "groupIds": [
+              "de8bc027-7b2d-40d8-8dca-3664ed196663"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.810Z",
+            "categoryId": "143f50f4-927a-4d2f-b257-9f3c8034fe15",
+            "description": "Enough for one packet. Keep it cold.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.608Z",
+        "description": "The same pasta, dry, in its blue paper."
+      },
+      {
+        "id": "252e86a5-d6d4-4d1e-9645-1bc759e519dc",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "5e5ca18a-fbcb-4dbf-9e83-79c03f68ffd2",
+            "name": "Chinotto",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.824Z",
+            "categoryId": "252e86a5-d6d4-4d1e-9645-1bc759e519dc",
+            "description": "Bitter orange soda, dark and dry.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c4af43f6-6539-495d-b717-1a3af7134039",
+            "name": "Limonata",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.829Z",
+            "categoryId": "252e86a5-d6d4-4d1e-9645-1bc759e519dc",
+            "description": "Lemon, sugar, bubbles.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "bd307a0f-9ad6-4aaa-bc47-13ac30046fe1",
+            "name": "Aranciata rossa",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.837Z",
+            "categoryId": "252e86a5-d6d4-4d1e-9645-1bc759e519dc",
+            "description": "Blood orange soda.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e28531d2-3a51-4a9e-8701-89f2d8a10466",
+            "name": "Acqua frizzante",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.843Z",
+            "categoryId": "252e86a5-d6d4-4d1e-9645-1bc759e519dc",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "81b8b885-a6ed-48b2-9e15-8be5eb5dfeaf",
+            "name": "Caffè",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T03:50:54.850Z",
+            "categoryId": "252e86a5-d6d4-4d1e-9645-1bc759e519dc",
+            "description": "A double, short.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T03:50:54.613Z",
+        "description": "Cold, except one."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 1,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "3fa8d1be-8149-4bad-ab93-9f02536ea550",
+        "max": 1,
+        "min": 1,
+        "name": "Bite",
+        "usedBy": 9,
+        "options": [
+          {
+            "id": "815d387d-68d1-43ff-89bf-96aeb5bba9c1",
+            "name": "Al dente",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "531b2ff9-26f1-4354-bcc2-bf439b92d308",
+            "name": "A minute longer",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.542Z",
+        "description": ""
+      },
+      {
+        "id": "e49f5b62-8073-4ce5-b903-df66e31057c4",
+        "max": 4,
+        "min": 0,
+        "name": "On top",
+        "usedBy": 9,
+        "options": [
+          {
+            "id": "225733e8-5cba-49a6-b7ee-7cf26ecf4c4a",
+            "name": "A whole burrata",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 650,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f61ac899-cde4-4f02-9713-3d6858c241d9",
+            "name": "Crisp guanciale",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          },
+          {
+            "id": "af659c1d-4f37-40c8-8b81-c37de97ec2c4",
+            "name": "Whipped ricotta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "82de48c9-43f6-48d1-a154-e0263f4fec06",
+            "name": "Toasted breadcrumbs",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3b1e99ac-4866-42d3-b636-dc3bd3c3237a",
+            "name": "Extra sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.534Z",
+        "description": "Up to four."
+      },
+      {
+        "id": "de8bc027-7b2d-40d8-8dca-3664ed196663",
+        "max": 1,
+        "min": 1,
+        "name": "Sauce in the jar",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "8dbb0685-3dba-4b80-afc1-e640a0ef0300",
+            "name": "Tomato and basil",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "09f6883c-73ae-41f6-9d69-5a0339810a68",
+            "name": "Vodka cream",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.559Z",
+        "description": ""
+      },
+      {
+        "id": "2ef9cb38-641d-4f30-84ee-a98a49961814",
+        "max": 1,
+        "min": 1,
+        "name": "Shape",
+        "usedBy": 9,
+        "options": [
+          {
+            "id": "d42c90fa-736f-4d37-a33e-ccbeebb2356a",
+            "name": "Rigatoni",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "62caf81c-051b-491e-8883-c82858bd148e",
+            "name": "Paccheri",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "feb3db0b-f736-4f0c-b94c-cfda41e2cfea",
+            "name": "Casarecce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a68d0fae-1888-4faa-8d56-5768a97be039",
+            "name": "Fusilli",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9c32081f-3655-4388-934b-b6995868a435",
+            "name": "Lumache",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a6485ae6-cf0e-4499-8b3a-d43a6e0e7f65",
+            "name": "Mafaldine",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e1902448-2665-4498-bbc5-4cd299bee39c",
+            "name": "Spaghettoni",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1a16bd45-22e5-492b-b6d4-191d1b64dd62",
+            "name": "Orecchiette",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "25037d9f-8899-46c2-8580-a4a7f89fec8e",
+            "name": "Tagliatelle",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f66363fc-2b74-472e-9dbc-afbd92e8548e",
+            "name": "Gluten-free rigatoni",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.514Z",
+        "description": "Seven dried shapes, two fresh ones, one without gluten."
+      },
+      {
+        "id": "70646f02-c2d7-4ed2-9fb0-3154fb78756d",
+        "max": 1,
+        "min": 1,
+        "name": "Shape in the packet",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "9538b826-63b9-4dc7-8b13-ba50e42ce738",
+            "name": "Rigatoni",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "015904c3-14d4-4cf9-a8f6-0a1d1dbff037",
+            "name": "Paccheri",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cd3ed8a3-e311-4633-955f-1f0b4964e1a2",
+            "name": "Casarecce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "46879ece-2a51-4c9f-ab2e-4012abd9e68c",
+            "name": "Fusilli",
+            "available": false,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9a117079-c505-465d-b424-52511c7cfe16",
+            "name": "Lumache",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e47cb3f1-6385-4494-9ad6-03c0f5dbebaf",
+            "name": "Mafaldine",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1934f9bb-99a1-4bac-9acb-03c4d31f49e0",
+            "name": "Spaghettoni",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.552Z",
+        "description": "Dried shapes only."
+      },
+      {
+        "id": "6f0aa96b-7cab-4228-84bb-566b73531d24",
+        "max": 2,
+        "min": 0,
+        "name": "With it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4048f7e7-3838-421e-b12c-a6a228945042",
+            "name": "Whipped ricotta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "37c541a9-61ac-426e-a394-0a05491a80f8",
+            "name": "Tomato sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.566Z",
+        "description": "Up to two."
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Bronzo",
+    "phone": "+16175550146",
+    "email": "hello@bronzo.example",
+    "addressLine1": "12 Sugarhouse Lane",
+    "addressLine2": null,
+    "locality": "Boston",
+    "region": "MA",
+    "postcode": "02210",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 70000,
+    "taxLabel": "Meals tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 20,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 40,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 2
+        },
+        {
+          "opens": "17:00",
+          "closes": "22:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 3
+        },
+        {
+          "opens": "17:00",
+          "closes": "22:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 4
+        },
+        {
+          "opens": "17:00",
+          "closes": "22:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 5
+        },
+        {
+          "opens": "17:00",
+          "closes": "23:00",
+          "weekday": 5
+        },
+        {
+          "opens": "12:00",
+          "closes": "23:00",
+          "weekday": 6
+        },
+        {
+          "opens": "12:00",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "d8f0053a-85b1-4a95-950f-81af31b520e6",
+        "fee": 299,
+        "name": "Fort Point",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": 6000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T03:50:54.457Z"
+      },
+      {
+        "id": "b39981a9-9523-45c6-9936-a349ba2b1e32",
+        "fee": 399,
+        "name": "South Boston",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "02127"
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.466Z"
+      },
+      {
+        "id": "57f1398e-e3c1-4ea5-adfc-2bb8879d4f12",
+        "fee": 499,
+        "name": "South End",
+        "active": true,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "02118"
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.474Z"
+      },
+      {
+        "id": "69247a5e-6665-46f8-a49d-c10c082d8f58",
+        "fee": 649,
+        "name": "Charlestown",
+        "active": false,
+        "minimum": 4000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "02129"
+          }
+        ],
+        "updatedAt": "2026-12-22T03:50:54.482Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

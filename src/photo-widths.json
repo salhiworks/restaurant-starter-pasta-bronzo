@@ -1,0 +1,283 @@
+{
+  "photos/paper-blue.jpg": [
+    1400
+  ],
+  "photos/paper-pale.jpg": [
+    1400
+  ],
+  "photos/tear-top.png": [
+    960,
+    1440,
+    1920,
+    2688
+  ],
+  "photos/tear-bottom.png": [
+    960,
+    1440,
+    1920,
+    2688
+  ],
+  "photos/tear-top-pale.png": [
+    960,
+    1440,
+    1920,
+    2688
+  ],
+  "photos/tear-bottom-pale.png": [
+    960,
+    1440,
+    1920,
+    2688
+  ],
+  "photos/ink.png": [
+    720
+  ],
+  "photos/window.png": [
+    480,
+    800,
+    1200,
+    1846
+  ],
+  "photos/vodka.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/amatriciana.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/norma.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/pistacchi.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/funghi.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/pomodoro.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/cacio-e-pepe.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/salsiccia.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/ragu.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/shape-rigatoni.png": [
+    120,
+    240,
+    480,
+    800,
+    898
+  ],
+  "photos/shape-paccheri.png": [
+    120,
+    240,
+    480,
+    800,
+    1200,
+    1223
+  ],
+  "photos/shape-casarecce.png": [
+    120,
+    240,
+    377
+  ],
+  "photos/shape-fusilli.png": [
+    120,
+    240,
+    480,
+    524
+  ],
+  "photos/shape-lumache.png": [
+    120,
+    240,
+    480,
+    800,
+    923
+  ],
+  "photos/shape-mafaldine.png": [
+    640,
+    960,
+    1400,
+    2656
+  ],
+  "photos/shape-spaghettoni.png": [
+    640,
+    960,
+    1400,
+    2656,
+    2659
+  ],
+  "photos/shape-orecchiette.png": [
+    120,
+    240,
+    480,
+    800,
+    1109
+  ],
+  "photos/shape-tagliatelle.png": [
+    120,
+    240,
+    480,
+    800,
+    1200
+  ],
+  "photos/burrata.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/arancini.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/polpette.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/carciofi.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/lasagna.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/ziti.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/cicoria.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/arance.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/focaccia.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/mortadella.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/tiramisu.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/cannoli.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/torta.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/packet.png": [
+    240,
+    480,
+    800,
+    834
+  ],
+  "photos/jars.png": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/die.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/room.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+  ],
+  "photos/share.jpg": []
+}

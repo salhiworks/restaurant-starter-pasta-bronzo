@@ -1,0 +1,28 @@
+{
+  "items": {
+    "Alla vodka": "photos/vodka.jpg",
+    "All’amatriciana": "photos/amatriciana.jpg",
+    "Alla Norma": "photos/norma.jpg",
+    "Al pesto di pistacchi": "photos/pistacchi.jpg",
+    "Ai funghi": "photos/funghi.jpg",
+    "Al pomodoro": "photos/pomodoro.jpg",
+    "Cacio e pepe": "photos/cacio-e-pepe.jpg",
+    "Con salsiccia e cime di rapa": "photos/salsiccia.jpg",
+    "Al ragù": "photos/ragu.jpg",
+    "Burrata e pomodorini": "photos/burrata.png",
+    "Arancini al ragù": "photos/arancini.png",
+    "Polpette al sugo": "photos/polpette.png",
+    "Carciofi fritti": "photos/carciofi.png",
+    "Lasagna verde": "photos/lasagna.png",
+    "Ziti al forno": "photos/ziti.png",
+    "Cicoria e acciughe": "photos/cicoria.png",
+    "Arance e finocchio": "photos/arance.png",
+    "Focaccia al rosmarino": "photos/focaccia.png",
+    "Focaccia e mortadella": "photos/mortadella.png",
+    "Tiramisù": "photos/tiramisu.png",
+    "Cannoli": "photos/cannoli.png",
+    "Torta all’olio": "photos/torta.png",
+    "Blue paper packet": "photos/packet.png",
+    "Jar of sauce": "photos/jars.png"
+  }
+}

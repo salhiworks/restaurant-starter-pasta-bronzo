@@ -1,0 +1,696 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/pasta-bronzo (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "paper-blue",
+   "master": "generated/paper-blue",
+   "ratio": "1:1",
+   "width": 1400,
+   "widths": [
+    1400
+   ],
+   "avif": true,
+   "alt": "Blue sugar paper, folded once"
+  },
+  {
+   "name": "paper-pale",
+   "master": "generated/paper-pale",
+   "ratio": "1:1",
+   "width": 1400,
+   "widths": [
+    1400
+   ],
+   "avif": true,
+   "alt": "The pale inside of blue sugar paper"
+  },
+  {
+   "name": "tear-top",
+   "master": "generated/tear-top",
+   "ratio": "2688:806",
+   "width": 2688,
+   "widths": [
+    960,
+    1440,
+    1920,
+    2688
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "The upper half of a sheet of blue sugar paper, torn across"
+  },
+  {
+   "name": "tear-bottom",
+   "master": "generated/tear-bottom",
+   "ratio": "2688:714",
+   "width": 2688,
+   "widths": [
+    960,
+    1440,
+    1920,
+    2688
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "The lower half of a sheet of blue sugar paper, torn across"
+  },
+  {
+   "name": "tear-top-pale",
+   "master": "generated/tear-top-pale",
+   "ratio": "2688:806",
+   "width": 2688,
+   "widths": [
+    960,
+    1440,
+    1920,
+    2688
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "The upper half of the pale side of a sheet of sugar paper, torn across"
+  },
+  {
+   "name": "tear-bottom-pale",
+   "master": "generated/tear-bottom-pale",
+   "ratio": "2688:714",
+   "width": 2688,
+   "widths": [
+    960,
+    1440,
+    1920,
+    2688
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "The lower half of the pale side of a sheet of sugar paper, torn across"
+  },
+  {
+   "name": "ink",
+   "master": "generated/ink",
+   "ratio": "1:1",
+   "width": 720,
+   "widths": [
+    720
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "The wear of printed ink on paper"
+  },
+  {
+   "name": "window",
+   "master": "generated/window",
+   "ratio": "1846:1092",
+   "width": 1846,
+   "widths": [
+    480,
+    800,
+    1200,
+    1846
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A window torn in blue sugar paper"
+  },
+  {
+   "name": "vodka",
+   "master": "generated/vodka",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Rigatoni in a glossy orange vodka cream sauce, very close, with a basil leaf and grated cheese"
+  },
+  {
+   "name": "amatriciana",
+   "master": "generated/amatriciana",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Paccheri in brick-red tomato sauce with crisp strips of guanciale, very close"
+  },
+  {
+   "name": "norma",
+   "master": "generated/norma",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Casarecce with tomato, fried eggplant, basil and curls of ricotta salata, very close"
+  },
+  {
+   "name": "pistacchi",
+   "master": "generated/pistacchi",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Fusilli thick with bright green pistachio pesto and lemon zest, very close"
+  },
+  {
+   "name": "funghi",
+   "master": "generated/funghi",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Lumache in a brown mushroom and butter sauce with thyme and Parmigiano, very close"
+  },
+  {
+   "name": "pomodoro",
+   "master": "generated/pomodoro",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Ruffled mafaldine in scarlet tomato sauce with burst cherry tomatoes and basil, very close"
+  },
+  {
+   "name": "cacio-e-pepe",
+   "master": "generated/cacio-e-pepe",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Coils of thick spaghettoni in creamy Pecorino sauce with crushed black pepper, very close"
+  },
+  {
+   "name": "salsiccia",
+   "master": "generated/salsiccia",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Orecchiette with browned sausage, broccoli rabe, garlic and chili, very close"
+  },
+  {
+   "name": "ragu",
+   "master": "generated/ragu",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Ribbons of tagliatelle folded through a thick meat ragù, very close"
+  },
+  {
+   "name": "shape-rigatoni",
+   "master": "generated/shape-rigatoni",
+   "ratio": "898:1354",
+   "width": 898,
+   "widths": [
+    120,
+    240,
+    480,
+    800,
+    898
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry rigatone, ridged and rough"
+  },
+  {
+   "name": "shape-paccheri",
+   "master": "generated/shape-paccheri",
+   "ratio": "1223:1344",
+   "width": 1223,
+   "widths": [
+    120,
+    240,
+    480,
+    800,
+    1200,
+    1223
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry pacchero, a wide smooth tube"
+  },
+  {
+   "name": "shape-casarecce",
+   "master": "generated/shape-casarecce",
+   "ratio": "377:1356",
+   "width": 377,
+   "widths": [
+    120,
+    240,
+    377
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry casareccia, a twisted scroll"
+  },
+  {
+   "name": "shape-fusilli",
+   "master": "generated/shape-fusilli",
+   "ratio": "524:1359",
+   "width": 524,
+   "widths": [
+    120,
+    240,
+    480,
+    524
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry fusillo, a tight spiral"
+  },
+  {
+   "name": "shape-lumache",
+   "master": "generated/shape-lumache",
+   "ratio": "923:1320",
+   "width": 923,
+   "widths": [
+    120,
+    240,
+    480,
+    800,
+    923
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry lumaca, a ridged shell"
+  },
+  {
+   "name": "shape-mafaldine",
+   "master": "generated/shape-mafaldine",
+   "ratio": "2656:292",
+   "width": 2656,
+   "widths": [
+    640,
+    960,
+    1400,
+    2656
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry mafaldina, a long ribbon with two ruffled edges"
+  },
+  {
+   "name": "shape-spaghettoni",
+   "master": "generated/shape-spaghettoni",
+   "ratio": "2659:79",
+   "width": 2659,
+   "widths": [
+    640,
+    960,
+    1400,
+    2656,
+    2659
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One dry spaghettone, a thick straight strand"
+  },
+  {
+   "name": "shape-orecchiette",
+   "master": "generated/shape-orecchiette",
+   "ratio": "1109:1343",
+   "width": 1109,
+   "widths": [
+    120,
+    240,
+    480,
+    800,
+    1109
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One fresh orecchietta, a thumbed little cup"
+  },
+  {
+   "name": "shape-tagliatelle",
+   "master": "generated/shape-tagliatelle",
+   "ratio": "2020:2005",
+   "width": 1200,
+   "widths": [
+    120,
+    240,
+    480,
+    800,
+    1200
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "One nest of fresh egg tagliatelle"
+  },
+  {
+   "name": "burrata",
+   "master": "generated/burrata-cut",
+   "ratio": "2047:2048",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Burrata torn open over blistered tomatoes, with grilled bread"
+  },
+  {
+   "name": "arancini",
+   "master": "generated/arancini-cut",
+   "ratio": "2035:2027",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Four golden arancini, one broken open on saffron rice and ragù, with tomato sauce"
+  },
+  {
+   "name": "polpette",
+   "master": "generated/polpette-cut",
+   "ratio": "2023:2034",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Meatballs in tomato sauce with whipped ricotta"
+  },
+  {
+   "name": "carciofi",
+   "master": "generated/carciofi-cut",
+   "ratio": "2048:1915",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Fried baby artichokes opened like flowers, with charred lemon and aioli"
+  },
+  {
+   "name": "lasagna",
+   "master": "generated/lasagna-cut",
+   "ratio": "2048:1360",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A tall corner of lasagna with green pasta, ragù and béchamel, the top blistered"
+  },
+  {
+   "name": "ziti",
+   "master": "generated/ziti-cut",
+   "ratio": "2048:2002",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Baked ziti in a black steel pan, with meatballs, browned mozzarella and ricotta"
+  },
+  {
+   "name": "cicoria",
+   "master": "generated/cicoria-cut",
+   "ratio": "2045:2048",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Curled chicory and radicchio with anchovies, breadcrumbs and Pecorino"
+  },
+  {
+   "name": "arance",
+   "master": "generated/arance-cut",
+   "ratio": "2033:2048",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Orange, blood orange and fennel salad with black olives"
+  },
+  {
+   "name": "focaccia",
+   "master": "generated/focaccia-cut",
+   "ratio": "2043:1353",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A slab of rosemary focaccia, one corner torn off"
+  },
+  {
+   "name": "mortadella",
+   "master": "generated/mortadella-cut",
+   "ratio": "2036:1360",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Focaccia filled with mortadella, stracciatella and pistachios"
+  },
+  {
+   "name": "tiramisu",
+   "master": "generated/tiramisu-cut",
+   "ratio": "2046:2022",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A square of tiramisù under a thick coat of cocoa"
+  },
+  {
+   "name": "cannoli",
+   "master": "generated/cannoli-cut",
+   "ratio": "2019:1341",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Three cannoli with ricotta cream, pistachio and candied orange"
+  },
+  {
+   "name": "torta",
+   "master": "generated/torta-cut",
+   "ratio": "2027:2047",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A wedge of olive oil cake with mascarpone and orange"
+  },
+  {
+   "name": "packet",
+   "master": "generated/packet-cut",
+   "ratio": "834:2031",
+   "width": 834,
+   "widths": [
+    240,
+    480,
+    800,
+    834
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A packet of dry pasta wrapped in blue paper and tied with string, with a blank label"
+  },
+  {
+   "name": "jars",
+   "master": "generated/jars-cut",
+   "ratio": "2002:1839",
+   "width": 1600,
+   "widths": [
+    240,
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Two jars of sauce: tomato and basil, and vodka cream"
+  },
+  {
+   "name": "die",
+   "master": "generated/die",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "Rigatoni pushed out of a worn bronze die, their skin rough and pale"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600,
+    2048
+   ],
+   "avif": true,
+   "alt": "The counter at Bronzo: a wall of blue drawers with glass fronts, each full of a different pasta shape"
+  },
+  {
+   "name": "share",
+   "master": "generated/share",
+   "ratio": "1200:630",
+   "width": 1200,
+   "widths": [],
+   "alt": "Rigatoni alla vodka seen through a tear in blue sugar paper"
+  }
+ ]
+}

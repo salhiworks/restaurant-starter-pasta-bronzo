@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Bronzo — pasta bar in Fort Point, Boston</title>
+    <meta name="description" content="Bronze-cut and fresh pasta by the bowl in Fort Point, Boston. Pick a shape, then its sauce, and order online for pickup or delivery.">
+    <meta name="theme-color" content="#2c5298">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bronzo">
+    <meta property="og:title" content="Bronzo — pick a shape, then its sauce">
+    <meta property="og:description" content="Bronze-cut and fresh pasta by the bowl in Fort Point, Boston. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sauced pasta seen through a tear in deep blue paper">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The dish behind the tear is the largest picture on the home page: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/vodka.1200w.avif" imagesrcset="/photos/vodka.480w.avif 480w, /photos/vodka.800w.avif 800w, /photos/vodka.1200w.avif 1200w, /photos/vodka.1600w.avif 1600w, /photos/vodka.2048w.avif 2048w" imagesizes="(min-aspect-ratio: 3/2) 115vw, 130vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Bronzo",
+        "servesCuisine": ["Italian", "Pasta"],
+        "telephone": "+1-617-555-0146",
+        "email": "hello@bronzo.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "12 Sugarhouse Lane",
+          "addressLocality": "Boston",
+          "addressRegion": "MA",
+          "postalCode": "02210",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
