@@ -400,3 +400,10 @@ dialog::backdrop { background: rgb(9 20 46 / .72); }
 @media (max-width: 359px) {
   :root { --side: 12px; } .words { font-size: 21px; gap: 3px; } .order-btn { font-size: 21px; padding: 0 8px 4px; gap: 5px; } .order-btn .count { min-width: 22px; height: 22px; font-size: 17px; }
 }
+
+/* A long name is set smaller and wraps between its words, so it is never cut and the buttons keep their place. Shorter names look the same as before. */
+.brand.is-long { font-size: 40px; line-height: .86; padding: 6px 0 10px; letter-spacing: -.035em; text-wrap: balance; }
+.foot-name { font-size: min(37.6vw, calc(226vw / var(--n, 6))); }
+@media (max-width: 1099px) { .brand.is-long { font-size: 28px; } }
+@media (max-width: 699px) { .brand.is-long { font-size: 24px; padding: 4px 0 8px; } }
+@media (max-width: 359px) { .brand.is-long { font-size: 19px; } }

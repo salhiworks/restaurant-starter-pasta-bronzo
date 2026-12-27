@@ -6,7 +6,7 @@ import { readTrackingToken, trackingPath, type OrderStatus, type TrackedOrder } 
 import { useReadable, useTracking } from '@profitstudio/restaurant-engine/react';
 import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { itemImage } from '../lib/images';
 import { useShapes } from '../lib/shapes';
 import { menu, myOrders } from '../lib/store';
@@ -36,10 +36,13 @@ const STEPS: Record<'pickup' | 'delivery', OrderStatus[]> = {
   pickup: ['received', 'accepted', 'preparing', 'ready', 'completed'],
   delivery: ['received', 'accepted', 'preparing', 'out_for_delivery', 'completed'],
 };
+/** The headline of an order that ended without food: plain words instead of the cheerful ones. */
+const ENDED_AS: Partial<Record<OrderStatus, string>> = { rejected: 'this order was not accepted', expired: 'this order was not accepted', cancelled: 'this order was cancelled', no_show: 'this order was not picked up' };
 
 function useToken() {
   const [token, setToken] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 
@@ -60,13 +63,13 @@ export function OrderPlaced() {
     <div className="track">
       {o && <Closing o={o} />}
       <div className="track-in">
-        <h1 className="huge ink">we have your order</h1>
+        <h1 className="huge ink">{(o && ENDED_AS[o.status]) ?? 'we have your order'}</h1>
         {t.status === 'loading' && <p role="status" className="lead">Loading your order…</p>}
         {o && (
           <div className="track-grid">
             <div>
               <p className="order-code big">order <span className="num">{o.code}</span></p>
-              <p className="status-line lead">{o.status === 'received' ? <WithNumerals text={`${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.`} /> : STATUS[o.status]}</p>
+              <p className="status-line lead">{o.status === 'received' ? <WithNumerals text={`${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.`} /> : <>{STATUS[o.status]}{FINAL_BAD.includes(o.status) && o.reason && REASON[o.reason] ? ` — ${REASON[o.reason]}` : ''}</>}</p>
               <p className="track-actions">
                 <Link to={trackingPath(token, '/track')} className="label-btn label-btn--big">Track this order</Link>
                 {__RESTAURANT_MODE__ === 'demo' && <Link to="/admin#/orders" className="text-btn">View demo dashboard</Link>}

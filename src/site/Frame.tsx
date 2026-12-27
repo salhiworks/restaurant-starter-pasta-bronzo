@@ -91,7 +91,7 @@ export function Frame({ path, children }: { path: string; children: ReactNode })
       <div className={`site${path === '/' ? ' is-home' : ''}`}>
         <a className="skip" href="#main">Skip to content</a>
         <header className="strip">
-          <Link to="/" className="brand ink" aria-label={`${name}, home`}>{small(name)}</Link>
+          <Link to="/" className={`brand ink${name.length > 9 ? ' is-long' : ''}`} aria-label={`${name}, home`}>{small(name)}</Link>
           {status && <p className={`status strip-status ${status.tone}`}><strong>{status.head}</strong> <span><WithNumerals text={status.detail} /></span></p>}
         </header>
         <div className="bar">
@@ -110,7 +110,7 @@ export function Frame({ path, children }: { path: string; children: ReactNode })
         <main id="main" tabIndex={-1}>{children}</main>
 
         <footer className="foot">
-          <p className="foot-name ink" aria-hidden="true">{small(name)}</p>
+          <p className="foot-name ink" aria-hidden="true" style={{ ['--n' as string]: name.length }}>{small(name)}</p>
           <div className="foot-in">
             <div className="foot-col">
               {place && <p>{place}</p>}
